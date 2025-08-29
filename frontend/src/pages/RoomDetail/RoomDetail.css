@@ -1,0 +1,52 @@
+.rcontainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rcontainer img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* White box for room details */
+.room-details {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* space between sentences */
+}
+
+.room-details p {
+  margin: 0;
+  line-height: 1.8; /* more spacing between lines */
+}
+
+.amenities ul {
+  margin: 6px 0 0 20px;
+  padding: 0;
+}
+
+.rcontainer button {
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  align-self: start; /* button aligns left */
+}
+
+.rcontainer button:hover {
+  background-color: #0056b3;
+}

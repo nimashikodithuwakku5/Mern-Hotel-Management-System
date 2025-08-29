@@ -1,0 +1,177 @@
+/* Container for About Page */
+/* HERO SLIDER */
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 90vh; /* top portion of the page */
+  overflow: hidden;
+  margin-bottom: 70px;
+  border-radius: 8px;
+}
+
+.hero-slider .hero-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.hero-slider .hero-slide.active {
+  opacity: 1;
+}
+
+/* Dots */
+.hero-slider .dots {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+}
+
+.hero-slider .dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hero-slider .dot.active {
+  background-color: white;
+}
+
+/* Arrows */
+.hero-slider .arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  padding: 8px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 50%;
+  user-select: none;
+}
+
+.hero-slider .arrow.left { left: 15px; }
+.hero-slider .arrow.right { right: 15px; }
+
+
+
+.about-page {
+  padding: 0px; /* reduced padding */
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+/* Section Title */
+.about-page .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+  color: #1a1a1a;
+  margin-top: 2px;
+}
+
+/* Subtitle */
+.about-page .section-subtitle {
+  font-size: 1.1rem;
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* About Sections */
+.about-page .about-section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 50px;
+  flex-wrap: wrap; /* responsive */
+}
+
+/* Reverse layout for alternating sections */
+.about-page .about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Image Styling */
+.about-page .about-section img {
+  width: 100%;
+  max-width: 600px; /* larger images */
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Image Hover Effect */
+.about-page .about-section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Text container inside section */
+.about-page .about-section div {
+  flex: 1;
+}
+
+/* Section heading */
+.about-page .about-section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* Section paragraph */
+.about-page .about-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Responsive for tablets */
+@media screen and (max-width: 900px) {
+  .about-page .about-section {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .about-page .about-section img {
+    max-width: 100%;
+  }
+
+  .about-page .about-section div {
+    flex: unset;
+  }
+}
+
+/* Small devices */
+@media screen and (max-width: 500px) {
+  .about-page {
+    padding: 12px;
+  }
+
+  .about-page .section-title {
+    font-size: 2rem;
+  }
+
+  .about-page .about-section h3 {
+    font-size: 1.4rem;
+  }
+
+  .about-page .about-section p {
+    font-size: 0.95rem;
+  }
+}
